@@ -113,40 +113,40 @@
     </thead>
     <tbody>
       <tr>
-        <td><a href="https://github.com/adiscripts03/3D_UPLIN_SIH" target="_blank" rel="noopener noreferrer"><b>3D UPLIN (SIH)</b></a></td>
-        <td>Geospatial and 3D digital twin</td>
-        <td><code>Python</code> &middot; <code>Three.js</code> &middot; <code>Unity</code> &middot; <code>Spatial AI</code></td>
-        <td>Completed</td>
-      </tr>
-      <tr>
-        <td><a href="https://github.com/aviraL27/llm-gateway" target="_blank" rel="noopener noreferrer"><b>LLM Gateway</b></a></td>
-        <td>AI routing and orchestration proxy</td>
-        <td><code>Node.js</code> &middot; <code>TypeScript</code> &middot; <code>Redis</code> &middot; <code>Docker</code></td>
+        <td><a href="https://github.com/aviraL27/llm-gateway" target="_blank" rel="noopener noreferrer"><b>Multi-Tenant LLM Gateway</b></a></td>
+        <td>AI routing, fallback &amp; PII redaction proxy</td>
+        <td><code>TypeScript</code> &middot; <code>Node.js</code> &middot; <code>Redis</code> &middot; <code>BullMQ</code></td>
         <td>Active&nbsp;deployment</td>
       </tr>
       <tr>
-        <td><a href="https://github.com/aviraL27/analysis-platform" target="_blank" rel="noopener noreferrer"><b>Analysis Platform</b></a></td>
-        <td>High-volume telemetry and analytics</td>
-        <td><code>React</code> &middot; <code>TypeScript</code> &middot; <code>PostgreSQL</code> &middot; <code>FastAPI</code></td>
+        <td><a href="https://github.com/aviraL27/analysis-platform" target="_blank" rel="noopener noreferrer"><b>Analytiq</b></a></td>
+        <td>Privacy-first real-time web analytics</td>
+        <td><code>React</code> &middot; <code>TypeScript</code> &middot; <code>PostgreSQL</code> &middot; <code>TimescaleDB</code></td>
         <td>In&nbsp;production</td>
       </tr>
       <tr>
-        <td><a href="https://github.com/adiscripts03/NYAYA_AI" target="_blank" rel="noopener noreferrer"><b>Nyaya AI</b></a></td>
-        <td>Legal intelligence and semantic search</td>
-        <td><code>Python</code> &middot; <code>FastAPI</code> &middot; <code>LangChain</code> &middot; <code>Vector DB</code></td>
+        <td><a href="https://github.com/aviraL27/SatyaPramaan" target="_blank" rel="noopener noreferrer"><b>SatyaPramaan</b></a></td>
+        <td>Tamper-proof digital certificate verification</td>
+        <td><code>React</code> &middot; <code>Node.js</code> &middot; <code>MongoDB</code> &middot; <code>Redis</code></td>
+        <td>Live</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/aviraL27/ReadEasy" target="_blank" rel="noopener noreferrer"><b>ReadEasy</b></a></td>
+        <td>Zero-upload client-side PDF restyler</td>
+        <td><code>TypeScript</code> &middot; <code>React</code> &middot; <code>PDF.js</code> &middot; <code>Tailwind&nbsp;CSS</code></td>
+        <td>Live</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/aviraL27/FleetTrack" target="_blank" rel="noopener noreferrer"><b>FleetTrack</b></a></td>
+        <td>Live fleet &amp; dispatch operations dashboard</td>
+        <td><code>React</code> &middot; <code>Express</code> &middot; <code>MongoDB</code> &middot; <code>Node.js</code></td>
+        <td>Live</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/aviraL27/issue-pilot" target="_blank" rel="noopener noreferrer"><b>3D UPLIN &amp; IssuePilot</b></a></td>
+        <td>3D city map twin &amp; OSS issue finder</td>
+        <td><code>Python</code> &middot; <code>Three.js</code> &middot; <code>TypeScript</code> &middot; <code>FastAPI</code></td>
         <td>Completed</td>
-      </tr>
-      <tr>
-        <td><a href="https://github.com/adiscripts03/JAL-SETU-GIS" target="_blank" rel="noopener noreferrer"><b>Jal Setu GIS</b></a></td>
-        <td>IoT and water resource telemetry</td>
-        <td><code>GIS</code> &middot; <code>PostGIS</code> &middot; <code>Node.js</code> &middot; <code>React</code></td>
-        <td>Operational</td>
-      </tr>
-      <tr>
-        <td><a href="https://github.com/aviraL27/KisaanBazar" target="_blank" rel="noopener noreferrer"><b>KisaanBazar</b></a></td>
-        <td>Agri-tech real-time marketplace</td>
-        <td><code>React</code> &middot; <code>Express</code> &middot; <code>MongoDB</code> &middot; <code>WebSockets</code></td>
-        <td>Archived</td>
       </tr>
     </tbody>
   </table>
